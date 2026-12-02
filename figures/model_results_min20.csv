@@ -1,0 +1,5 @@
+Model,RMSE,MAE,R2
+Mean baseline,0.1667,0.1337,-0.0001
+Ridge,0.1495,0.1164,0.1959
+Random Forest,0.1401,0.1085,0.2933
+Hist Gradient Boosting,0.1395,0.1073,0.3
